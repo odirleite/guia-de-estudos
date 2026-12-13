@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t">
+  <title id="t">Livro aberto com letras e pena de escrita</title>
+  <rect width="800" height="520" fill="#EAF2FB"/>
+  <circle cx="680" cy="100" r="40" fill="#CFE3F7"/>
+  <circle cx="110" cy="410" r="30" fill="#FBE3D3"/>
+  <!-- pena -->
+  <g transform="rotate(-18 200 170)">
+    <path d="M105 300C120 190 185 105 300 70c-8 118-70 205-170 238z" fill="#F2B25C"/>
+    <path d="M130 285C175 215 225 160 285 95" stroke="#B45309" stroke-width="7" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- livro -->
+  <path d="M400 250c-70-45-150-50-225-25v245c75-25 155-20 225 25 70-45 150-50 225-25V225c-75-25-155-20-225 25z" fill="#FFFFFF" stroke="#0E6B5C" stroke-width="7"/>
+  <path d="M400 250v245" stroke="#0E6B5C" stroke-width="7"/>
+  <g stroke="#BFD9D2" stroke-width="8" stroke-linecap="round">
+    <path d="M205 275c50-12 100-10 145 8M205 310c50-12 100-10 145 8M205 345c50-12 100-10 125 0"/>
+    <path d="M455 283c45-18 95-20 145-8M455 318c45-18 95-20 145-8"/>
+  </g>
+  <text x="205" y="415" font-family="Georgia, serif" font-size="72" font-weight="bold" fill="#0E6B5C">Aa</text>
+  <text x="470" y="415" font-family="Georgia, serif" font-size="54" font-style="italic" fill="#E4572E">texto</text>
+  <!-- marcador -->
+  <path d="M560 210l34 18-12 22 24 12-38 52-22-70z" fill="#E4572E"/>
+</svg>

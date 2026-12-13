@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t">
+  <title id="t">Hospital universitário federal com cruz médica e livro aberto</title>
+  <rect width="800" height="520" fill="#E3F0E9"/>
+  <circle cx="660" cy="105" r="52" fill="#F2B25C"/>
+  <circle cx="120" cy="120" r="34" fill="#BFE0D2"/>
+  <circle cx="700" cy="200" r="22" fill="#BFE0D2"/>
+  <rect x="60" y="430" width="680" height="14" rx="7" fill="#0E6B5C"/>
+  <!-- prédio -->
+  <rect x="250" y="190" width="300" height="240" fill="#FFFFFF"/>
+  <polygon points="235,195 400,105 565,195" fill="#0A4F44"/>
+  <rect x="385" y="78" width="30" height="30" fill="#0A4F44"/>
+  <circle cx="400" cy="160" r="34" fill="#FFFFFF"/>
+  <path d="M392 142h16v14h14v16h-14v14h-16v-14h-14v-16h14z" fill="#E4572E"/>
+  <g fill="#9AD3C0">
+    <rect x="275" y="225" width="34" height="26" rx="4"/><rect x="383" y="225" width="34" height="26" rx="4"/><rect x="491" y="225" width="34" height="26" rx="4"/>
+    <rect x="275" y="275" width="34" height="26" rx="4"/><rect x="491" y="275" width="34" height="26" rx="4"/>
+    <rect x="275" y="325" width="34" height="26" rx="4"/><rect x="491" y="325" width="34" height="26" rx="4"/>
+  </g>
+  <rect x="383" y="275" width="34" height="155" rx="6" fill="#0E6B5C"/>
+  <!-- árvores -->
+  <g>
+    <rect x="168" y="360" width="16" height="70" fill="#8A5A2B"/>
+    <circle cx="176" cy="320" r="52" fill="#2E9E77"/>
+    <rect x="616" y="360" width="16" height="70" fill="#8A5A2B"/>
+    <circle cx="624" cy="320" r="52" fill="#2E9E77"/>
+  </g>
+  <!-- livro aberto na base -->
+  <g>
+    <path d="M400 462c-45-28-95-30-140-14v58c45-16 95-14 140 14 45-28 95-30 140-14v-58c-45-16-95-14-140 14z" fill="#FFFFFF" stroke="#0E6B5C" stroke-width="6"/>
+    <path d="M400 462v58" stroke="#0E6B5C" stroke-width="6"/>
+    <path d="M282 468c32-8 64-6 92 8M282 488c32-8 64-6 92 8" stroke="#B9D8CC" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M426 476c28-14 60-16 92-8M426 496c28-14 60-16 92-8" stroke="#B9D8CC" stroke-width="6" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

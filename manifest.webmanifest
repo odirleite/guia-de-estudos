@@ -1,0 +1,25 @@
+{
+  "name": "HU Estuda — Guia de Estudos EBSERH / HU Brasil",
+  "short_name": "HU Estuda",
+  "description": "Aulas, flashcards, simulado gamificado e redação para o concurso EBSERH (HU Brasil). Estude offline.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#faf8f2",
+  "theme_color": "#0e6b5c",
+  "categories": ["education", "reference"],
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Flashcards", "short_name": "Cards", "url": "./#flashcards", "description": "Revisar flashcards do guia" },
+    { "name": "Simulado", "short_name": "Simulado", "url": "./#simulado", "description": "Responder questões com gabarito comentado" },
+    { "name": "Aulas", "short_name": "Aulas", "url": "./#aulas", "description": "Ler as aulas completas" }
+  ]
+}

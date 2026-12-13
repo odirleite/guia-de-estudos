@@ -1,0 +1,20 @@
+{
+  "name": "hu-estuda-ebserh",
+  "version": "1.1.0",
+  "private": true,
+  "description": "PWA de estudos para o concurso EBSERH / HU Brasil: aulas, flashcards, simulado gamificado e redação — com todo o conteúdo do guia original preservado.",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/servir.mjs 8080",
+    "preview": "node scripts/servir.mjs 8080",
+    "icones": "node scripts/gerar-icones.mjs",
+    "extrair": "node scripts/extrair-guia-original.mjs",
+    "triagem": "node scripts/extrair-texto-pdfs.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "pdfjs-dist": "^6.5.438"
+  }
+}

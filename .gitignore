@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+Thumbs.db
+# Apostilas/cursinhos: material de origem da triagem, nunca vai para o git público
+*.pdf

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t">
+  <title id="t">Prancheta com itens verificados, alvo e cronômetro</title>
+  <rect width="800" height="520" fill="#FBF1E2"/>
+  <!-- alvo -->
+  <g>
+    <circle cx="645" cy="130" r="78" fill="#E4572E"/>
+    <circle r="52" cx="645" cy="130" fill="#FFFFFF"/>
+    <circle r="27" cx="645" cy="130" fill="#0E6B5C"/>
+    <path d="M660 112l55-48" stroke="#17211D" stroke-width="8" stroke-linecap="round"/>
+    <path d="M715 52l38 12-26 28z" fill="#F2B25C"/>
+  </g>
+  <!-- prancheta -->
+  <rect x="215" y="95" width="300" height="360" rx="24" fill="#8A5A2B"/>
+  <rect x="240" y="130" width="250" height="305" rx="12" fill="#FFFFFF"/>
+  <rect x="320" y="78" width="90" height="44" rx="16" fill="#F2B25C"/>
+  <g stroke="#BFD9D2" stroke-width="9" stroke-linecap="round">
+    <path d="M285 215h160M285 270h160M285 325h115"/>
+  </g>
+  <g stroke="#0E6B5C" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M265 205l14 14 24-28"/>
+    <path d="M265 260l14 14 24-28"/>
+  </g>
+  <path d="M265 315l14 14 24-28" stroke="#E4572E" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- cronômetro -->
+  <g>
+    <circle cx="205" cy="390" r="62" fill="#FFFFFF" stroke="#0E6B5C" stroke-width="10"/>
+    <rect x="192" y="312" width="26" height="22" rx="6" fill="#0A4F44"/>
+    <path d="M205 390v-34M205 390l26 14" stroke="#E4572E" stroke-width="9" stroke-linecap="round"/>
+  </g>
+</svg>

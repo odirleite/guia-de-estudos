@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>HU Estuda — Guia de Estudos EBSERH / HU Brasil</title>
+  <meta name="description" content="Plataforma de estudos para o concurso EBSERH (HU Brasil): aulas completas, flashcards, simulado gamificado e redação dissertativa. Funciona offline e pode ser instalado no celular.">
+  <meta name="theme-color" id="meta-theme-color" content="#0e6b5c">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="HU Estuda — Guia de Estudos EBSERH / HU Brasil">
+  <meta property="og:description" content="Aulas, flashcards e simulado gamificado para o concurso EBSERH (HU Brasil), com todo o conteúdo do guia original preservado.">
+  <meta property="og:image" content="assets/icons/icon-512.png">
+  <meta property="og:locale" content="pt_BR">
+  <script>
+    // Tema antes da primeira pintura (evita flash claro/escuro)
+    (function () {
+      try {
+        var salvo = localStorage.getItem('hu-estuda-tema');
+        var escuro = salvo ? salvo === 'dark'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = escuro ? 'dark' : 'light';
+        document.getElementById('meta-theme-color').content = escuro ? '#0b100e' : '#0e6b5c';
+      } catch (e) { /* localStorage indisponível: mantém light */ }
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Figtree:wght@300..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="topbar">
+    <a class="brand nav-view-link" href="#inicio" data-view="inicio" aria-label="HU Estuda — voltar ao início">
+      <img src="assets/icons/favicon.svg" alt="" width="34" height="34">
+      <span class="brand-text">
+        <strong>HU Estuda</strong>
+        <small>EBSERH • HU Brasil</small>
+      </span>
+    </a>
+    <nav class="topnav" aria-label="Navegação principal — abas do guia">
+      <a class="nav-view-link" href="#inicio" data-view="inicio">Início</a>
+      <a class="nav-view-link" href="#painel" data-view="painel">Painel</a>
+      <a class="nav-view-link" href="#aulas" data-view="aulas">Aulas</a>
+      <a class="nav-view-link" href="#flashcards" data-view="flashcards">Flashcards</a>
+      <a class="nav-view-link" href="#simulado" data-view="simulado">Simulado</a>
+      <a class="nav-view-link" href="#redacao" data-view="redacao">Redação</a>
+    </nav>
+    <div class="topbar-actions">
+      <button type="button" class="btn btn--ghost" id="btn-instalar" hidden>
+        <span aria-hidden="true">⬇</span> Instalar app
+      </button>
+      <button type="button" class="btn btn--ghost" id="btn-tema" aria-pressed="false" aria-label="Alternar tema claro e escuro">
+        <span id="btn-tema-icone" aria-hidden="true">☾</span>
+        <span id="btn-tema-rotulo">Escuro</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO -->
+    <section class="hero" id="inicio" aria-labelledby="titulo-principal">
+      <div class="hero-copy">
+        <p class="kicker">Concurso Público Nacional • Edital nº 04/2024 • Assistente Administrativo e Áreas Comuns</p>
+        <h1 id="titulo-principal">Guia de Estudos para Concurso Ebserh</h1>
+        <p class="lead">
+          Plataforma completa de preparação estruturada a partir de todas as apostilas, editais e normas
+          reunidas no caderno de fontes: diagnóstico transparente de lacunas e desatualizações, aulas
+          aprofundadas com exemplos literais, flashcards comentados, simulado com todas as questões das
+          apostilas e oficina de texto dissertativo-argumentativo.
+        </p>
+        <p class="hero-counts" id="hero-contagem" aria-live="polite">Carregando conteúdo…</p>
+        <div class="btn-row">
+          <a class="btn" href="#painel">Continuar estudando</a>
+          <a class="btn btn--secondary" href="#simulado">Ir ao simulado</a>
+        </div>
+        <p class="hero-note">Funciona offline depois do primeiro acesso e pode ser instalado na tela inicial do celular.</p>
+      </div>
+      <figure class="hero-figure">
+        <img src="assets/img/hero-hospital.svg" alt="Ilustração de hospital universitário federal com cruz médica e livro aberto, representando ensino, pesquisa e assistência gratuita no SUS." width="800" height="520">
+        <figcaption>Assistência gratuita no SUS + ensino, pesquisa e extensão: a missão da EBSERH — agora com a marca <strong>HU Brasil</strong>.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ATUALIZAÇÃO 2026: HU BRASIL -->
+    <section class="section-block band-wash" id="atualizacao-2026" aria-labelledby="titulo-atualizacao">
+      <div class="section-header">
+        <p class="kicker">Atualização 2026 • Tema novo de prova</p>
+        <h2 class="section-title" id="titulo-atualizacao">EBSERH agora é HU Brasil</h2>
+        <p class="section-subtitle">
+          Em 25 de março de 2026, a estatal apresentou a nova marca <strong>HU Brasil</strong> (Hospitais
+          Universitários Federais). Atenção à pegadinha: mudou o <strong>nome fantasia/marca</strong> —
+          a <strong>razão social continua sendo Empresa Brasileira de Serviços Hospitalares (Ebserh)</strong>,
+          empresa pública criada pela Lei nº 12.550/2011 e vinculada ao Ministério da Educação (MEC).
+        </p>
+      </div>
+      <div class="fact-grid">
+        <div class="fact-card">
+          <span class="fact-number">45</span>
+          <span class="fact-label">hospitais universitários federais administrados em todo o Brasil</span>
+        </div>
+        <div class="fact-card">
+          <span class="fact-number">87 mil</span>
+          <span class="fact-label">trabalhadores na rede HU Brasil</span>
+        </div>
+        <div class="fact-card">
+          <span class="fact-number">~10 mil</span>
+          <span class="fact-label">leitos hospitalares na rede</span>
+        </div>
+        <div class="fact-card">
+          <span class="fact-number">7 milhões</span>
+          <span class="fact-label">consultas e 500 mil cirurgias realizadas por ano (Agência Gov, 25/03/2026)</span>
+        </div>
+      </div>
+      <div class="callout">
+        <p class="callout-title">Como cai em prova</p>
+        <ul>
+          <li><strong>Marca ≠ razão social:</strong> “Ebserh agora é HU Brasil” vale como nome fantasia; juridicamente é a mesma empresa pública da Lei nº 12.550/2011.</li>
+          <li><strong>Vínculo:</strong> continua vinculada ao <strong>MEC</strong> — nas atividades assistenciais, observa as orientações do Ministério da Saúde.</li>
+          <li><strong>Novos flashcards e questões:</strong> o baralho e o simulado ganharam itens marcados com o selo “Atualização 2026” sobre essa mudança.</li>
+        </ul>
+      </div>
+      <p class="source-line">
+        Fontes oficiais:
+        <a href="https://agenciagov.ebc.com.br/noticias/202603/ebserh-agora-e-hubrasil" target="_blank" rel="noopener">Agência Gov — nova marca HU Brasil (25/03/2026)</a> •
+        <a href="https://www.gov.br/hubrasil/pt-br/acesso-a-informacao/institucional/sobre" target="_blank" rel="noopener">Portal HU Brasil — Sobre</a> •
+        <a href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12550.htm" target="_blank" rel="noopener">Lei nº 12.550/2011 (Planalto)</a>
+      </p>
+    </section>
+
+    <!-- PAINEL DE PROGRESSO + GAMIFICAÇÃO -->
+    <section class="section-block" id="painel" aria-labelledby="titulo-painel">
+      <div class="section-header">
+        <p class="kicker">Acompanhamento em tempo real</p>
+        <h2 class="section-title" id="titulo-painel">Painel Funcional de Desempenho e Progresso</h2>
+        <p class="section-subtitle">
+          Seu painel começa zerado. Conclua aulas, marque tópicos do edital, domine flashcards ou responda
+          às questões do simulado para acompanhar sua evolução salva automaticamente neste aparelho.
+        </p>
+      </div>
+
+      <div class="dashboard-grid">
+        <div class="kpi-card kpi-card--hero">
+          <span class="kpi-label">Progresso Geral no Guia</span>
+          <span class="kpi-value" id="kpi-progresso">0%</span>
+          <div class="progress-bar" role="progressbar" aria-label="Progresso geral" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="barra-progresso-geral-wrap">
+            <span class="progress-fill" id="barra-progresso-geral"></span>
+          </div>
+          <span class="kpi-caption">Peso: 40% aulas + 40% acertos no simulado + 20% flashcards</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Aulas Concluídas</span>
+          <span class="kpi-value" id="kpi-aulas">0 / 5</span>
+          <span class="kpi-caption" id="kpi-topicos">0 / 15 metas do edital marcadas</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Resultados nos Quizzes</span>
+          <span class="kpi-value" id="kpi-quiz">0 / 18</span>
+          <span class="kpi-caption" id="kpi-acuracia">Taxa de acerto: 0% (0 acertos)</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Flashcards Dominados</span>
+          <span class="kpi-value" id="kpi-flashcards">0 / 20</span>
+          <span class="kpi-caption" id="kpi-redacao-status">Redação: rascunho não iniciado</span>
+        </div>
+      </div>
+
+      <div class="game-card">
+        <div class="game-head">
+          <div>
+            <span class="kpi-label">Nível <span id="xp-nivel-numero">1</span> • <span id="xp-nivel-titulo">Aprendiz HU</span></span>
+            <span class="game-xp"><strong id="xp-pontos">0</strong> XP</span>
+          </div>
+          <span class="kpi-caption" id="xp-proximo">Faltam 100 XP para o próximo nível</span>
+        </div>
+        <div class="progress-bar progress-bar--xp" role="progressbar" aria-label="Progresso para o próximo nível" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="barra-xp-wrap">
+          <span class="progress-fill" id="barra-xp"></span>
+        </div>
+        <p class="kpi-caption">
+          Ganhe XP: aula concluída +100 • meta do edital +15 • flashcard dominado +25 • questão correta +40 •
+          redação a partir de 220 palavras +30. Desmarcar um item retira seus XP — os pontos são recalculados do seu progresso real.
+        </p>
+        <h3 class="game-sub">Conquistas</h3>
+        <div class="badge-grid" id="badges-grid"></div>
+      </div>
+
+      <div class="chart-card">
+        <h3>Desempenho por Disciplina (Aulas vs. Acertos no Simulado)</h3>
+        <p class="kpi-caption">Faixa verde clara indica a meta de referência de 70% de domínio para provas FGV.</p>
+        <div id="chart-desempenho"></div>
+      </div>
+
+      <div class="callout">
+        <p class="callout-title">Panorama do Edital nas Fontes</p>
+        <p>
+          <strong>Certame-base:</strong> Empresa Brasileira de Serviços Hospitalares (Ebserh) — 3 editais
+          publicados com <strong>545 vagas</strong> (níveis médio, técnico e superior) e iniciais de até
+          <strong>R$ 17 mil</strong> (fonte Gran Cursos).<br>
+          <strong>Foco administrativo:</strong> Edital nº 04 – EBSERH/Nacional – Área Administrativa, de
+          20/12/2024, cargo de Assistente Administrativo, banca <strong>FGV</strong> (Apostila Opção).
+        </p>
+      </div>
+
+      <div class="btn-row">
+        <button type="button" class="btn btn--secondary" id="btn-exportar">Exportar Relatório (.txt)</button>
+        <button type="button" class="btn btn--danger-ghost" id="btn-reiniciar">Reiniciar Progresso</button>
+      </div>
+      <p class="feedback" id="painel-feedback" aria-live="polite"></p>
+      <p class="kpi-caption" id="painel-estado-msg"></p>
+    </section>
+
+    <!-- LACUNAS -->
+    <section class="section-block" id="lacunas" aria-labelledby="titulo-lacunas">
+      <div class="section-header">
+        <p class="kicker">Auditoria crítica do caderno de fontes</p>
+        <h2 class="section-title" id="titulo-lacunas">Lacunas, Desatualizações e Ruídos Identificados nas Fontes</h2>
+        <p class="section-subtitle">
+          Antes de estudar, conheça as divergências reais detectadas entre os materiais reunidos (Gran,
+          Apostila Opção 2024, Editora Solução 2023, EBSERH-AP, Memoriza.aí, Memorex, Estatuto GOV.BR e
+          Lei 8.112/90) para não errar pegadinhas de prova.
+        </p>
+      </div>
+      <div class="btn-row" role="group" aria-label="Filtrar lacunas por categoria">
+        <button type="button" class="btn btn--secondary lacuna-filter" id="filtro-lacuna-todas" data-categoria="todas" aria-pressed="true">Todas</button>
+        <button type="button" class="btn btn--secondary lacuna-filter" id="filtro-lacuna-desat" data-categoria="desatualizacao" aria-pressed="false">Desatualizações</button>
+        <button type="button" class="btn btn--secondary lacuna-filter" id="filtro-lacuna-lacuna" data-categoria="lacuna" aria-pressed="false">Lacunas de Recorte</button>
+        <button type="button" class="btn btn--secondary lacuna-filter" id="filtro-lacuna-ruido" data-categoria="ruido" aria-pressed="false">Ruídos e Conflitos</button>
+      </div>
+      <div class="card-grid--wide" id="lista-lacunas"></div>
+    </section>
+
+    <!-- MÓDULOS -->
+    <section class="section-block" id="modulos" aria-labelledby="titulo-modulos">
+      <div class="section-header">
+        <p class="kicker">Trilha estruturada de estudo</p>
+        <h2 class="section-title" id="titulo-modulos">Os 6 Módulos Progressivos do Guia</h2>
+        <p class="section-subtitle">
+          Siga a sequência progressiva do edital ou navegue diretamente para o módulo desejado.
+          Cada conclusão atualiza o painel superior.
+        </p>
+      </div>
+      <div class="card-grid--wide" id="grid-modulos"></div>
+    </section>
+
+    <!-- AULAS COMPLETAS (conteúdo original embutido por scripts/extrair-guia-original.mjs) -->
+    <section class="section-block" id="aulas" aria-labelledby="titulo-aulas">
+      <div class="section-header">
+        <p class="kicker">Conteúdo teórico aprofundado</p>
+        <h2 class="section-title" id="titulo-aulas">Aulas Completas Baseadas em Todo o Material</h2>
+        <p class="section-subtitle">
+          Explicações extensas, regras gramaticais, fórmulas matemáticas, dispositivos literais da legislação
+          EBSERH e do SUS, quadros comparativos de Administração Pública e checklists do edital.
+        </p>
+      </div>
+      <!-- AULAS-GERADAS:INICIO -->
+      <!-- Gerado por scripts/extrair-guia-original.mjs — não editar à mão. -->
+      <article class="lesson-card" id="modulo-1" aria-labelledby="titulo-aula-1">
+        <header class="lesson-header">
+          <div>
+            <span class="chip" data-status="info" id="badge-aula-m1">Módulo 01 • Pendente</span>
+            <h3 class="lesson-title" id="titulo-aula-1">Aula 01 — Língua Portuguesa Aplicada</h3>
+          </div>
+          <button type="button" class="btn btn--concluir" id="btn-concluir-m1" data-lesson-toggle="m1" aria-pressed="false">Marcar aula como concluída</button>
+        </header>
+        <figure class="lesson-figure">
+          <img src="assets/img/modulo-portugues.svg" alt="Livro aberto e pena de escrita, símbolos de Língua Portuguesa e interpretação de texto." loading="lazy" width="800" height="520">
+          <figcaption>Argumentação, ortografia e morfossintaxe dominam a Aula 01.</figcaption>
+        </figure>
+        <div class="lesson-body">
+<h4>1. Estrutura Programática no Edital nº 04/2024 e Foco da Banca FGV</h4>
+          <p>
+            O índice da <em>Apostila Opção</em> organiza a disciplina de Língua Portuguesa em 11 eixos fundamentais: (1) Compreensão e interpretação de textos; (2) Tipologia textual e gêneros textuais; (3) Ortografia oficial; (4) Acentuação gráfica; (5) Classes de palavras; (6) Uso do sinal indicativo de crase; (7) Sintaxe da oração e do período; (8) Pontuação; (9) Concordância nominal e verbal; (10) Regência nominal e verbal; e (11) Significação das palavras. O material <em>Memoriza.aí (Dicas 21 a 30)</em> reforça esses núcleos com pontos de alta incidência: encontros vocálicos, preposições, emprego de tempos e modos verbais (especialmente o modo indicativo), hipônimos, orações reduzidas e desenvolvidas, vozes verbais e funções sintáticas.
+          </p>
+
+          <h4>2. Argumentação, Tipologia e Gêneros Textuais (Excerto Literal Opção)</h4>
+          <p>
+            Conforme o texto literal da <em>Apostila Opção</em>, a <strong>argumentação</strong> é o processo pelo qual o autor apresenta e desenvolve suas ideias com o intuito de convencer ou persuadir o leitor. Em um texto argumentativo, ela é indispensável para construir um raciocínio lógico e coeso que sustente a tese ou o ponto de vista defendido. A argumentação manifesta-se diretamente nos textos dissertativos, artigos de opinião, editoriais e ensaios, podendo também surgir de maneira indireta em textos literários e expositivos.
+          </p>
+          <ul>
+            <li><strong>Tipologia textual (Dica 28):</strong> refere-se à estrutura predominante e à intenção discursiva — narração (sequência de fatos no tempo), descrição (retrato de seres/ambientes), dissertação expositiva (informar/explicar conceitos sem defesa opinativa dominante), dissertação argumentativa (defesa de tese com provas e raciocínio lógico) e injunção (instruções, comandos, editais e normas).</li>
+            <li><strong>Gêneros textuais:</strong> são realizações sociocomunicativas concretas (ofício, memorando, editorial, parecer, bula, relatório hospitalar). Enquanto os tipos são limitados (cerca de cinco), os gêneros são múltiplos e adaptam-se à função social.</li>
+            <li><strong>Significação das palavras e Hipônimos (Dica 25):</strong> <em>hiperônimo</em> é o termo de sentido mais amplo (ex.: <em>hospital universitário</em> ou <em>medicamento</em>); <em>hipônimo</em> é o termo de sentido mais específico contido no anterior (ex.: <em>ambulatório</em>, <em>analgésico</em>). A FGV explora intensamente a substituição coesiva por hiperônimos e hipônimos para evitar repetição vocabular.</li>
+          </ul>
+
+          <h4>3. Ortografia Oficial, Acentuação Gráfica e Encontros Vocálicos (Base: Questão Solução/IBFC + Dica 21)</h4>
+          <p>
+            A questão literal presente na apostila da <em>Editora Solução</em> testa diretamente as regras do Novo Acordo Ortográfico. Para não errar em nenhuma banca, domine o quadro normativo completo:
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Regra do Novo Acordo</th>
+                  <th>Como aplicar</th>
+                  <th>Exemplos das Apostilas e Derivados</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Hiatos "oo" e "eem"</strong></td>
+                  <td>Não levam acento circunflexo na primeira vogal dobrada.</td>
+                  <td><em>enjoo, voo, creem, deem, leem, veem</em> (mantêm acento apenas <em>têm</em> e <em>vêm</em> na 3ª pessoa do plural).</td>
+                </tr>
+                <tr>
+                  <td><strong>Ditongos abertos "ei" e "oi"</strong></td>
+                  <td>Perdem o acento agudo em palavras <strong>paroxítonas</strong>; mantêm o acento em palavras <strong>oxítonas</strong> e monossílabas tônicas.</td>
+                  <td>Paroxítonas sem acento: <em>ideia, heroico, assembleia, jiboia</em>.<br>Oxítonas com acento: <em>chapéus, heróis, papéis, anéis</em>.</td>
+                </tr>
+                <tr>
+                  <td><strong>Abolição do trema</strong></td>
+                  <td>O trema foi abolido em palavras portuguesas e aportuguesadas; subsiste apenas em nomes próprios estrangeiros e seus derivados.</td>
+                  <td>Correto: <em>tranquilo, aguentar, linguiça, cinquenta</em>.<br>Incorreto (erro da questão Solução): <em>tranqüilo, agüentar</em>. Exceção: <em>Müller, mülleriano</em>.</td>
+                </tr>
+                <tr>
+                  <td><strong>Acento diferencial</strong></td>
+                  <td>Desapareceu em pares como <em>para</em> (verbo) / <em>para</em> (preposição) e <em>pelo</em> (substantivo/verbo) / <em>pelo</em> (contração). Permanece em <em>pôde/pode</em> e <em>pôr/por</em>.</td>
+                  <td><em>Ele para o atendimento às 18h</em> (sem acento).</td>
+                </tr>
+                <tr>
+                  <td><strong>Encontros vocálicos (Dica 21)</strong></td>
+                  <td><strong>Ditongo</strong> (duas vogais/semivogais na mesma sílaba), <strong>tritongo</strong> (três na mesma sílaba) e <strong>hiato</strong> (duas vogais em sílabas separadas).</td>
+                  <td><em>sa-ú-de</em> (hiato acentuado na 2ª vogal tônica <em>i/u</em> sozinha ou seguida de <em>s</em>); <em>he-rói</em> (ditongo).</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4>4. Morfossintaxe Aplicada: Verbos, Preposições, Crase, Vozes e Período</h4>
+          <ul>
+            <li><strong>Preposições (Dica 22):</strong> conectivos invariáveis que estabelecem relação de subordinação e sentido entre termos (<em>a, ante, até, após, com, contra, de, desde, em, entre, para, perante, por, sem, sob, sobre, trás</em>). Atenção à preposição exigida pela regência verbal ou nominal, pois ela é pré-requisito para a <strong>crase</strong>.</li>
+            <li><strong>Uso do sinal indicativo de crase:</strong> fusão da preposição <em>a</em> + artigo definido feminino <em>a(s)</em> ou pronome demonstrativo <em>a(s), aquele(s), aquela(s), aquilo</em>. Nunca ocorre antes de verbo, palavra masculina (salvo expressão implícita "à moda de"), pronome de tratamento (exceto <em>senhora, senhorita, dona</em>) ou entre palavras repetidas (<em>cara a cara</em>).</li>
+            <li><strong>Tempos e Modos Verbais — Modo Indicativo (Dicas 23 e 24):</strong> expressa certeza e fatos reais. Presente (fato atual ou permanente), Pretérito Perfeito (concluído no passado), Pretérito Imperfeito (contínuo/habitual no passado), Pretérito Mais-que-perfeito (fato anterior a outro fato passado — ex.: <em>fizera / tinha feito</em>), Futuro do Presente e Futuro do Pretérito (fato condicionado ou posterior a evento passado).</li>
+            <li><strong>Vozes Verbais — Forma e Conversão (Dica 27):</strong> na conversão da voz ativa para a passiva analítica, o <strong>objeto direto</strong> da ativa torna-se <strong>sujeito paciente</strong> da passiva; o sujeito da ativa vira <strong>agente da passiva</strong>; e o verbo ganha o auxiliar <em>ser</em> (no mesmo tempo e modo do verbo principal) + particípio. Ex.: <em>"A Ebserh administrou os hospitais"</em> → <em>"Os hospitais foram administrados pela Ebserh"</em>. Na voz passiva sintética (pronominal), usa-se VTD/VTDI + pronome apassivador <em>se</em>, concordando o verbo com o sujeito paciente (<em>"Contrataram-se novos assistentes"</em>).</li>
+            <li><strong>Orações Reduzidas x Desenvolvidas (Dica 26):</strong> orações desenvolvidas possuem conjunção/pronome relativo e verbo flexionado (<em>"É necessário que o candidato estude o edital"</em>); orações reduzidas dispensam o conectivo e trazem o verbo no infinitivo, gerúndio ou particípio (<em>"É necessário estudar o edital"</em>).</li>
+            <li><strong>Concordância, Pontuação e Funções Sintáticas (Dicas 29 e 30):</strong> na FGV, observe o núcleo do sujeito para concordância verbal (não concorde o verbo com o adjunto adnominal preposicionado: <em>"A gestão dos hospitais federais exige rigor"</em>) e lembre-se da proibição absoluta da vírgula separando sujeito de verbo ou verbo de seu complemento.</li>
+          </ul>
+        </div>
+        <div class="checklist-grid" aria-label="Metas do Módulo 01">
+<label class="check-item"><input type="checkbox" id="chk-m1-1"><span>Dominei argumentação, tipologia e gêneros textuais</span></label>
+          <label class="check-item"><input type="checkbox" id="chk-m1-2"><span>Revisei Novo Acordo Ortográfico (ditongos, hiatos, trema)</span></label>
+          <label class="check-item"><input type="checkbox" id="chk-m1-3"><span>Pratiquei vozes verbais, crase, regência e concordância</span></label>
+        </div>
+      </article>
+
+      <article class="lesson-card" id="modulo-2" aria-labelledby="titulo-aula-2">
+        <header class="lesson-header">
+          <div>
+            <span class="chip" data-status="info" id="badge-aula-m2">Módulo 02 • Pendente</span>
+            <h3 class="lesson-title" id="titulo-aula-2">Aula 02 — Raciocínio Lógico, Matemático e Noções de Informática</h3>
+          </div>
+          <button type="button" class="btn btn--concluir" id="btn-concluir-m2" data-lesson-toggle="m2" aria-pressed="false">Marcar aula como concluída</button>
+        </header>
+        <figure class="lesson-figure">
+          <img src="assets/img/modulo-logica.svg" alt="Diagramas de conjuntos, símbolos de conectivos lógicos e percentual, símbolos de Raciocínio Lógico e Matemática." loading="lazy" width="800" height="520">
+          <figcaption>Conectivos, conjuntos e regra de três: a lógica da Aula 02.</figcaption>
+        </figure>
+        <div class="lesson-body">
+<h4>1. Divisão do Raciocínio Lógico nas Apostilas (`EBSERH-AP` e `Memoriza.aí`)</h4>
+          <p>
+            A apostila <em>EBSERH-AP</em> organiza o raciocínio em três grandes eixos: <strong>Raciocínio Lógico Dedutivo</strong> (lógica da argumentação, proposições simples e compostas, conectivos lógicos e diagramas lógicos), <strong>Raciocínio Lógico Matemático</strong> (conjuntos, porcentagens, regra de três, razão/proporção, álgebra/equação de 2º grau, combinatória, probabilidade, PA e PG) e <strong>Orientações Espacial e Temporal</strong> (figuras, dados, palitos e calendários/datas).
+          </p>
+
+          <h4>2. Lógica Proposicional e Dedutiva (Conectivos, Equivalências e Negações)</h4>
+          <p>
+            Uma <strong>proposição lógica</strong> é toda oração declarativa à qual se pode atribuir um valor lógico único: Verdadeiro (V) ou Falso (F). Não são proposições: frases exclamativas, interrogativas, imperativas e sentenças abertas sem quantificador.
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Conectivo</th>
+                  <th>Símbolo</th>
+                  <th>Regra de Valor Lógico</th>
+                  <th>Negação Clássica</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Conjunção ("e")</strong></td>
+                  <td>P ∧ Q</td>
+                  <td>Só é V quando P e Q são ambas V.</td>
+                  <td>¬P ∨ ¬Q (Lei de De Morgan: nega tudo e troca "e" por "ou").</td>
+                </tr>
+                <tr>
+                  <td><strong>Disjunção Inclusiva ("ou")</strong></td>
+                  <td>P ∨ Q</td>
+                  <td>Só é F quando P e Q são ambas F.</td>
+                  <td>¬P ∧ ¬Q (nega tudo e troca "ou" por "e").</td>
+                </tr>
+                <tr>
+                  <td><strong>Condicional ("Se P, então Q")</strong></td>
+                  <td>P → Q</td>
+                  <td>Só é F quando P é V e Q é F ("Vera Fischer").</td>
+                  <td>P ∧ ¬Q (Regra do "Mané": mantém a 1ª e nega a 2ª). Equivalência: ¬Q → ¬P ou ¬P ∨ Q.</td>
+                </tr>
+                <tr>
+                  <td><strong>Bicondicional ("se e somente se")</strong></td>
+                  <td>P ↔ Q</td>
+                  <td>É V quando P e Q têm valores iguais.</td>
+                  <td>P ⊻ Q (disjunção exclusiva: "Ou P, ou Q").</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4>3. Ferramentas Quantitativas Essenciais (Dicas 31 a 35 — Memoriza.aí)</h4>
+          <ul>
+            <li><strong>Intersecção e Conjuntos (Dica 33):</strong> para dois conjuntos A e B, a união é dada por <strong>n(A ∪ B) = n(A) + n(B) − n(A ∩ B)</strong>. Exemplo aplicado: se 60 funcionários atuam na triagem, 45 no faturamento e 15 em ambos os setores, o total distinto é 60 + 45 − 15 = 90 funcionários. Em diagramas lógicos ("Todo A é B"), o conjunto A fica totalmente contido em B; em "Algum A é B", há intersecção não vazia; em "Nenhum A é B", os conjuntos são disjuntos.</li>
+            <li><strong>Porcentagem (Dica 32):</strong> lembre-se de que aumentos e descontos sucessivos multiplicam fatores, não se somam! Um aumento de 20% seguido de desconto de 20% resulta em 1,20 × 0,80 = 0,96 (queda líquida de 4%).</li>
+            <li><strong>Regra de Três Simples (Dica 34):</strong> identifique antes se as grandezas são diretamente proporcionais (mais prontuários → mais tempo) ou inversamente proporcionais (mais assistentes no protocolo → menos tempo para concluir o lote, invertendo uma das razões na proporção).</li>
+            <li><strong>Razão e Proporção (Dica 35):</strong> razão é a divisão a/b; proporção é a igualdade a/b = c/d, em que o produto dos meios iguala o produto dos extremos (a·d = b·c).</li>
+            <li><strong>Equação do 2º Grau (Dica 31):</strong> ax² + bx + c = 0 (com a ≠ 0). Discriminante Δ = b² − 4ac; raízes por Bhaskara: x = (−b ± √Δ) / (2a). Soma das raízes S = −b/a e Produto P = c/a.</li>
+          </ul>
+
+          <h4>4. Bloco Complementar: Noções de Informática — Windows e Gerenciamento (Dicas 36 a 40)</h4>
+          <p>
+            Presente nos índices de <em>Apostila Opção</em>, <em>Solução Área Administrativa</em>, <em>EBSERH-AP</em> e nas <em>Dicas 36 a 40 do Memoriza.aí</em>, o módulo de Informática concentra cobrança prática em manipulação de arquivos no Windows:
+          </p>
+          <ul>
+            <li><strong>Teclas de Atalho (Dica 36):</strong> <code>Ctrl + C</code> (copiar), <code>Ctrl + X</code> (recortar), <code>Ctrl + V</code> (colar), <code>Ctrl + Z</code> (desfazer), <code>Ctrl + A</code> (selecionar tudo), <code>Win + E</code> (abrir Explorador de Arquivos), <code>Win + D</code> (mostrar área de trabalho), <code>Alt + Tab</code> (alternar janelas).</li>
+            <li><strong>Gerenciamento e Lixeira (Dicas 37 e 38):</strong> pressionar <code>Delete</code> em um disco rígido local envia o item à Lixeira (recuperável); pressionar <code>Shift + Delete</code> exclui permanentemente sem passar pela Lixeira. Em pendrives (unidades removíveis) e pastas de rede, a exclusão também costuma ser direta, sem Lixeira.</li>
+            <li><strong>Copiar/Colar e Guia "Início" (Dica 39):</strong> no Explorador de Arquivos do Windows, a guia <strong>"Início"</strong> na faixa de opções disponibiliza visualmente os comandos Copiar, Colar, Recortar, Mover para e Copiar para.</li>
+            <li><strong>Recortar e Arrastar Arquivos (Dica 40 — Excerto Literal):</strong> <em>"Quando você recorta um arquivo (ou seja, move) de um local para outro no Windows, o arquivo não é excluído imediatamente do local de origem. A ação de recortar apenas marca o arquivo para movimento, mas a exclusão real só ocorrerá após a colagem bem-sucedida no novo local."</em> Ao arrastar com o mouse dentro da <strong>mesma unidade</strong> (ex.: de C:\Docs para C:\Editais), o Windows <strong>move</strong>; entre <strong>unidades diferentes</strong> (ex.: de C:\ para D:\), o padrão é <strong>copiar</strong> (salvo segurando <code>Shift</code> para forçar mover, ou <code>Ctrl</code> para forçar copiar).</li>
+          </ul>
+        </div>
+        <div class="checklist-grid" aria-label="Metas do Módulo 02">
+<label class="check-item"><input type="checkbox" id="chk-m2-1"><span>Dominei conectivos lógicos, negações (De Morgan e Mané) e diagramas</span></label>
+          <label class="check-item"><input type="checkbox" id="chk-m2-2"><span>Revisei conjuntos (intersecção), porcentagem, regra de três e 2º grau</span></label>
+          <label class="check-item"><input type="checkbox" id="chk-m2-3"><span>Compreendi recortar/colar, arrastar e Lixeira no Windows</span></label>
+        </div>
+      </article>
+
+      <article class="lesson-card" id="modulo-3" aria-labelledby="titulo-aula-3">
+        <header class="lesson-header">
+          <div>
+            <span class="chip" data-status="info" id="badge-aula-m3">Módulo 03 • Pendente</span>
+            <h3 class="lesson-title" id="titulo-aula-3">Aula 03 — Legislação Aplicada à EBSERH</h3>
+          </div>
+          <button type="button" class="btn btn--concluir" id="btn-concluir-m3" data-lesson-toggle="m3" aria-pressed="false">Marcar aula como concluída</button>
+        </header>
+        <figure class="lesson-figure">
+          <img src="assets/img/modulo-legislacao.svg" alt="Prédio de colunas com escudo de verificação, símbolo de legislação e governança institucional." loading="lazy" width="800" height="520">
+          <figcaption>Natureza jurídica, Lei 12.550/2011 e governança na Aula 03.</figcaption>
+        </figure>
+        <div class="lesson-body">
+<h4>1. Natureza Jurídica, Sede e Arcabouço Normativo (Lei 12.550/2011, Estatuto e Regimento)</h4>
+          <p>
+            Combinando os excertos literais do <em>Regimento Interno da Administração Central</em> (aprovado na 188ª Reunião do Conselho de Administração, em 21/10/2024), do <em>Estatuto Social</em> (aprovado na AGO de 17/04/2024), da <em>Dica 20 (Memoriza.aí)</em> e das <em>Questões Gabaritadas Opção</em>, fixa-se o núcleo conceitual mais cobrado em prova:
+          </p>
+          <ul>
+            <li><strong>Natureza Jurídica:</strong> a EBSERH é uma <strong>empresa pública de capital fechado</strong>, com <strong>personalidade jurídica de direito privado</strong> e <strong>patrimônio próprio</strong>, integrante da Administração Pública Indireta.</li>
+            <li><strong>Vinculação Ministerial (pegadinha clássica!):</strong> é vinculada ao <strong>Ministério da Educação (MEC)</strong> — e NÃO ao Ministério da Saúde! Todavia, no desenvolvimento de suas atividades de assistência à saúde, observa as orientações emanadas pelo <strong>Ministério da Saúde</strong>.</li>
+            <li><strong>Sede e Atuação Territorial (Art. 2º do Estatuto Social):</strong> tem sede e foro em <strong>Brasília, Distrito Federal</strong>, podendo criar escritórios, representações, dependências, filiais e subsidiárias no País para desenvolver atividades inerentes ao seu objeto social.</li>
+            <li><strong>Estrutura da Rede EBSERH (Dica 20):</strong> dividida em duas partes — <strong>Administração Central</strong> e <strong>Hospitais Universitários Federais (HUFs)</strong> filiados mediante contrato.</li>
+            <li><strong>Leis de Regência (Art. 1º do Regimento e do Estatuto):</strong> Lei nº 12.550/2011 (criação da Ebserh), Lei nº 6.404/1976 (Sociedades por Ações), Lei nº 13.303/2016 (Estatuto das Estatais), Decreto nº 8.945/2016, Estatuto Social e Regimento Interno.</li>
+          </ul>
+
+          <h4>2. Finalidades, Objeto Social e Competências (Arts. 2º, 3º e 4º da Lei 12.550/2011)</h4>
+          <p>
+            Os excertos das questões da <em>Apostila Opção</em> detalham literalmente o que a Lei nº 12.550/2011 estabelece sobre capital e competências:
+          </p>
+          <ul>
+            <li><strong>Integralização do Capital Social (Art. 2º, § 1º):</strong> realizada com recursos oriundos de dotações consignadas no orçamento da União, bem como pela incorporação de qualquer espécie de bens e direitos suscetíveis de avaliação em dinheiro.</li>
+            <li><strong>Gratuidade no SUS e Apoio Acadêmico (Art. 3º):</strong> a EBSERH presta serviços <strong>gratuitos</strong> de assistência médico-hospitalar, ambulatorial e de apoio diagnóstico e terapêutico à comunidade no âmbito do SUS, além de prestar às instituições <strong>públicas federais</strong> de ensino superior e congêneres serviços de apoio ao ensino, à pesquisa, à extensão, ao ensino-aprendizagem e à formação de pessoas no campo da <strong>saúde pública</strong>.</li>
+            <li><strong>Competências Estratégicas (Art. 4º — base da Questão 1 de Legislação Opção):</strong> (I) administrar unidades hospitalares e prestar assistência no âmbito do SUS; (II) apoiar geração de conhecimento em pesquisas básicas, clínicas e aplicadas nos HUFs; (III) apoiar o processo de gestão dos HUFs com implementação de <strong>sistema de gestão único</strong> com geração de indicadores quantitativos e qualitativos para o estabelecimento de metas; e (IV) prestar apoio ao ensino, pesquisa e extensão.</li>
+            <li><strong>Sistemática de Acompanhamento e Avaliação (Excerto Opção):</strong> os contratos/ajustes preveem critérios e parâmetros objetivos de avaliação de resultados, cumprimento de metas de desempenho e observância de prazos, utilizados para aprimoramento de pessoal e melhorias estratégicas perante a população e as IFES.</li>
+          </ul>
+
+          <h4>3. Governança Corporativa e Unidades Consultivas (Estatuto GOV.BR + Regimento)</h4>
+          <ul>
+            <li><strong>Conselho de Administração (Art. 36 do Estatuto Social):</strong> é o órgão de deliberação estratégica e colegiada da Ebserh, devendo exercer suas atribuições considerando os interesses de longo prazo da empresa, os impactos de suas atividades na sociedade e no meio ambiente e os deveres fiduciários de seus membros (em alinhamento à Lei nº 13.303/2016).</li>
+            <li><strong>Comitê de Pessoas, Elegibilidade, Sucessão e Remuneração:</strong> atua na verificação dos requisitos e vedações de administradores e conselheiros; em caso de situação de impedimento, a configuração depende de prévia manifestação da Comissão de Ética Pública da Presidência da República (§ 3º do Estatuto).</li>
+            <li><strong>Centro de Competência de TI (Excerto Regimento Interno):</strong> unidade de duração perene ou temporária que atua de forma <strong>consultiva no nível operacional</strong>, composta por equipe multidisciplinar da Administração Central e dos HUFs da Rede Ebserh, analisando temas de tecnologia da informação e propondo padronizações técnicas e melhores práticas de sistemas e infraestrutura.</li>
+          </ul>
+
+          <div class="callout callout--warn">
+            <p class="callout-title">Atenção aos Normativos Internos Indicados no Edital</p>
+            <p style="margin:0;">
+              O índice da Apostila Opção lista ainda o <strong>Código de Ética e Conduta (2ª Edição, 2020)</strong>, o <strong>Regulamento de Pessoal</strong> e a <strong>Norma Operacional de Controle Disciplinar (atualizada em 17/01/2023)</strong>. Como os excertos do caderno não reproduzem a íntegra desses três documentos, consulte os PDFs completos no portal oficial da EBSERH antes da prova.
+            </p>
+          </div>
+        </div>
+        <div class="checklist-grid" aria-label="Metas do Módulo 03">
+<label class="check-item"><input type="checkbox" id="chk-m3-1"><span>Fixei natureza jurídica, vinculação ao MEC e sede em Brasília-DF</span></label>
+          <label class="check-item"><input type="checkbox" id="chk-m3-2"><span>Dominei os arts. 2º, 3º e 4º da Lei 12.550/2011 (gratuidade e competências)</span></label>
+          <label class="check-item"><input type="checkbox" id="chk-m3-3"><span>Revisei Conselho de Administração, Comitê e Centro de Competência</span></label>
+        </div>
+      </article>
+
+      <article class="lesson-card" id="modulo-4" aria-labelledby="titulo-aula-4">
+        <header class="lesson-header">
+          <div>
+            <span class="chip" data-status="info" id="badge-aula-m4">Módulo 04 • Pendente</span>
+            <h3 class="lesson-title" id="titulo-aula-4">Aula 04 — Legislação do SUS e Políticas Públicas de Saúde</h3>
+          </div>
+          <button type="button" class="btn btn--concluir" id="btn-concluir-m4" data-lesson-toggle="m4" aria-pressed="false">Marcar aula como concluída</button>
+        </header>
+        <figure class="lesson-figure">
+          <img src="assets/img/modulo-sus.svg" alt="Rede de nós conectados com coração e cruz ao centro, símbolo do SUS e das Redes de Atenção à Saúde." loading="lazy" width="800" height="520">
+          <figcaption>Princípios do SUS, RAS e humanização na Aula 04.</figcaption>
+        </figure>
+        <div class="lesson-body">
+<h4>1. Bases Constitucionais, Reforma Sanitária e Leis Orgânicas (Tópicos 1 a 6 do Índice)</h4>
+          <p>
+            O módulo de Políticas Públicas de Saúde e Educação da <em>Apostila Opção</em> é o mais extenso do edital (26 tópicos). A espinha dorsal começa nos <strong>arts. 194 a 200 da Constituição Federal de 1988</strong> (Título VIII — Da Ordem Social): a <strong>Seguridade Social</strong> compreende Saúde, Previdência Social e Assistência Social. A Saúde é direito de todos e dever do Estado (art. 196), organizada em rede regionalizada e hierarquizada que constitui o <strong>Sistema Único de Saúde (SUS)</strong>, sob três diretrizes constitucionais (art. 198): <strong>descentralização</strong> com direção única em cada esfera, <strong>atendimento integral</strong> (prioridade preventiva, sem prejuízo dos serviços assistenciais) e <strong>participação da comunidade</strong>.
+          </p>
+          <ul>
+            <li><strong>Lei nº 8.080/1990 (Lei Orgânica da Saúde):</strong> regula ações e serviços de saúde em todo o país. Consagra os princípios doutrinários (<strong>Universalidade</strong> de acesso, <strong>Integralidade</strong> da assistência e <strong>Equidade</strong> — tratar desigualmente os desiguais para reduzir vulnerabilidades) e organizativos (Descentralização, Regionalização, Hierarquização e Participação social).</li>
+            <li><strong>Integralidade do Cuidado (Excerto Literal Opção):</strong> a gestão do SUS deve garantir a integralidade do cuidado quanto à disponibilidade de tecnologias e medicamentos, implementando políticas que promovam a articulação entre os diferentes níveis de atenção e a melhoria contínua da qualidade dos serviços oferecidos aos usuários.</li>
+            <li><strong>Participação Social e Lei nº 8.142/1990 (Excerto Literal Opção + Res. CNS 453/2012):</strong> conforme o excerto literal da apostila, <em>"a participação social é um dos princípios fundamentais do SUS no Brasil. Ela se refere ao direito dos cidadãos de participarem ativamente do processo de gestão do SUS, tanto na definição de políticas públicas de saúde, quanto no controle social das ações e serviços oferecidos pelo sistema."</em> Exercida por duas instâncias colegiadas: <strong>Conferências de Saúde</strong> (a cada 4 anos, avaliam e propõem diretrizes) e <strong>Conselhos de Saúde</strong> (permanentes e deliberativos, composição paritária: 50% usuários, 25% trabalhadores de saúde, 25% gestores/prestadores).</li>
+            <li><strong>Decreto nº 7.508/2011:</strong> regulamenta a Lei 8.080/90 ao disciplinar o planejamento do SUS, a <strong>Região de Saúde</strong> (mínimo de atenção primária, urgência/emergência, atenção psicossocial, atenção ambulatorial especializada/hospitalar e vigilância em saúde), as <strong>Portas de Entrada</strong>, a <strong>RENAME</strong>, a <strong>RENASES</strong> e o <strong>COAP</strong> (Contrato Organizativo da Ação Pública da Saúde).</li>
+            <li><strong>Lei Complementar nº 141/2012:</strong> define o que são despesas com Ações e Serviços Públicos de Saúde (ASPS) e os percentuais mínimos de aplicação (Municípios: 15%; Estados/DF: 12%).</li>
+          </ul>
+
+          <h4>2. Redes de Atenção, Qualidade, Biossegurança e Humanização (Tópicos 7 a 13 e 21 a 26)</h4>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Norma / Política do Edital</th>
+                  <th>Finalidade Central para Prova (Assistente Administrativo / HUFs)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Determinantes Sociais, ESF/PNAB e RAS</strong></td>
+                  <td>Saúde influenciada por moradia, renda, educação e saneamento; Atenção Básica como coordenadora do cuidado nas Redes de Atenção à Saúde (RAS).</td>
+                </tr>
+                <tr>
+                  <td><strong>RDC nº 63/2011 (Anvisa)</strong></td>
+                  <td>Requisitos de Boas Práticas de Funcionamento para Serviços de Saúde (qualidade, gestão organizacional, prontuário, infraestrutura).</td>
+                </tr>
+                <tr>
+                  <td><strong>RDC nº 36/2013 e PNSP</strong></td>
+                  <td>Institui ações para a <strong>Segurança do Paciente</strong> em serviços de saúde, obrigando a criação dos Núcleos de Segurança do Paciente (NSP) e notificação de eventos adversos.</td>
+                </tr>
+                <tr>
+                  <td><strong>NR 32 (Portaria nº 485/2005)</strong></td>
+                  <td>Norma Regulamentadora de Segurança e Saúde no Trabalho em Serviços de Saúde: riscos biológicos, químicos, radiações ionizantes, proibição de reencape de agulhas e uso de adornos em áreas assistenciais.</td>
+                </tr>
+                <tr>
+                  <td><strong>PNHOSP e HumanizaSUS</strong></td>
+                  <td>Política Nacional de Atenção Hospitalar (papel dos hospitais na RAS) e Política Nacional de Humanização (acolhimento com classificação de risco, cogestão, clínica ampliada, valorização do trabalhador).</td>
+                </tr>
+                <tr>
+                  <td><strong>PNVS, PNEPS e Bioética</strong></td>
+                  <td>Política Nacional de Vigilância em Saúde; Educação Permanente em Saúde (Portaria 198/2004 — aprendizagem no trabalho nos HUFs); princípios bioéticos (autonomia, beneficência, não maleficência, justiça).</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4>3. Direitos dos Usuários, Gestão do Trabalho e Políticas de Equidade (Tópicos 15 a 20)</h4>
+          <p>
+            A banca FGV valoriza políticas contemporâneas de inclusão e direitos humanos no SUS. Memorize o objeto específico de cada portaria e resolução constante no índice da <em>Apostila Opção</em>:
+          </p>
+          <ul>
+            <li><strong>Resolução CNS nº 553/2017:</strong> Carta dos Direitos e Deveres da Pessoa Usuária da Saúde (atendimento humanizado, sigilo, identificação pelo nome social, acesso a prontuário).</li>
+            <li><strong>Resolução CNS nº 330/2003:</strong> princípios e diretrizes da NOB/RH-SUS para gestão do trabalho e educação na saúde.</li>
+            <li><strong>Portaria nº 992/2009:</strong> Política Nacional de Saúde Integral da População Negra (enfrentamento ao racismo institucional).</li>
+            <li><strong>Portaria nº 2.836/2011:</strong> Política Nacional de Saúde Integral LGBT.</li>
+            <li><strong>Portaria GM/MS nº 230/2023:</strong> institui o Programa Nacional de Equidade de Gênero, Raça e Valorização das Trabalhadoras no SUS.</li>
+            <li><strong>Portaria GM/MS nº 1.526/2023:</strong> altera as Portarias de Consolidação nº 2, 3 e 6/2017 para dispor sobre a <strong>PNAISPD</strong> (Pessoa com Deficiência) e a <strong>RCPD</strong> (Rede de Cuidados à Pessoa com Deficiência).</li>
+          </ul>
+        </div>
+        <div class="checklist-grid" aria-label="Metas do Módulo 04">
+<label class="check-item"><input type="checkbox" id="chk-m4-1"><span>Revisei CF arts. 194–200, Leis 8.080 e 8.142/90, Decreto 7.508 e LC 141</span></label>
+          <label class="check-item"><input type="checkbox" id="chk-m4-2"><span>Diferenciei RDC 63/2011, RDC 36/2013, NR 32, PNHOSP e HumanizaSUS</span></label>
+          <label class="check-item"><input type="checkbox" id="chk-m4-3"><span>Mapeei as resoluções do CNS e portarias de equidade (2009–2023)</span></label>
+        </div>
+      </article>
+
+      <article class="lesson-card" id="modulo-5" aria-labelledby="titulo-aula-5">
+        <header class="lesson-header">
+          <div>
+            <span class="chip" data-status="info" id="badge-aula-m5">Módulo 05 • Pendente</span>
+            <h3 class="lesson-title" id="titulo-aula-5">Aula 05 — Administração Pública, Direito Administrativo e Conhecimentos Específicos</h3>
+          </div>
+          <button type="button" class="btn btn--concluir" id="btn-concluir-m5" data-lesson-toggle="m5" aria-pressed="false">Marcar aula como concluída</button>
+        </header>
+        <figure class="lesson-figure">
+          <img src="assets/img/modulo-admin.svg" alt="Painel com gráficos, engrenagem e ciclo PDCA, símbolos de Administração Pública e gestão." loading="lazy" width="800" height="520">
+          <figcaption>PODC, orçamento e Direito Administrativo na Aula 05.</figcaption>
+        </figure>
+        <div class="lesson-body">
+<h4>1. Organização Administrativa e Entidades Paraestatais (Excerto Literal Opção)</h4>
+          <p>
+            Conforme a <em>Apostila Opção</em>, a <strong>Administração Direta</strong> corresponde ao conjunto de órgãos que compõem a estrutura das pessoas federativas (União, Estados, DF e Municípios), nos Poderes Executivo, Legislativo e Judiciário, que executam a atividade administrativa de forma <strong>centralizada</strong> (sem personalidade jurídica própria). Quando o ente cria novas pessoas jurídicas (Autarquias, Fundações Públicas, Empresas Públicas — caso da EBSERH — e Sociedades de Economia Mista), ocorre a <strong>descentralização</strong> administrativa, formando a <strong>Administração Indireta</strong>. Já a distribuição interna de competências entre órgãos de uma mesma pessoa jurídica denomina-se <strong>desconcentração</strong> (e a extinção/reunificação interna, <em>concentração</em>).
+          </p>
+          <p>
+            Ao lado do Estado atuam as <strong>Entidades Paraestatais (entes de colaboração)</strong>, cujo rol de 13 características consta literalmente na <em>Apostila Opção</em>:
+          </p>
+          <ul>
+            <li>Possuem natureza de <strong>pessoa jurídica de direito privado</strong>, instituídas por particulares mediante autorização legislativa, sem fins lucrativos.</li>
+            <li>Prestam serviço de utilidade pública (não serviço público estrito) para grupos ou categorias restritas (não à sociedade indistinta), mediante fomento e controle estatal (inclusive pelo TCU).</li>
+            <li>São financiadas por contribuições tributárias/parafiscais, podem gozar de imunidade tributária (art. 150, VI, <em>c</em>, CF/88) se filantrópicas.</li>
+            <li><strong>Regime e deveres:</strong> não pertencem a pessoa jurídica de direito público; seus dirigentes são escolhidos por procedimentos internos; <strong>não precisam realizar concurso público</strong>, mas <strong>precisam licitar</strong> (procedimento simplificado); seus empregados sujeitam-se à <strong>CLT</strong>, aplicando-se-lhes porém as normas da <strong>Lei nº 8.429/1992 (Improbidade Administrativa)</strong>.</li>
+          </ul>
+
+          <h4>2. Abordagem Neoclássica e Gestão Pública (Excerto Literal Opção + Específicos)</h4>
+          <p>
+            Nos Conhecimentos Específicos de Assistente Administrativo, a <em>Apostila Opção</em> destaca a <strong>Abordagem Neoclássica</strong> (início de 1950), que remodela a Teoria Clássica ao incorporar funções essencialmente humanas — <strong>Motivação, Liderança e Comunicação</strong> — sem abandonar a preocupação com objetivos e resultados. Seus fundamentos literais na apostila são:
+          </p>
+          <ol>
+            <li>A Administração é um processo operacional composto pelas funções: <strong>Planejamento, Organização, Direção e Controle (PODC)</strong>.</li>
+            <li>Apoia-se em princípios basilares e universais, com ênfase prática nas metas e resultados.</li>
+            <li>Apresenta visão flexível, de ajustamento e interatividade com o ambiente físico e cultural.</li>
+            <li>Caracteriza-se pelo <strong>ecletismo</strong> (absorção de contribuições de diversas teorias administrativas).</li>
+          </ol>
+          <p>
+            Em complemento, o índice específico exige o domínio da evolução pós-1930 (modelo patrimonialista → burocrático de 1936/DASP → gerencial/Nova Gestão Pública), ferramentas da qualidade (<strong>Ciclo PDCA</strong>: <em>Plan, Do, Check, Act</em>; Diagrama de Ishikawa; Pareto; 5W2H), mapeamento de processos, administração de materiais (curva ABC, inventário, estoque mínimo) e <strong>Arquivologia</strong> (protocolo: recebimento, registro, distribuição, tramitação e expedição; classificação; ordenação; <strong>Tabela de Temporalidade</strong>; guarda permanente/intermediária/corrente).
+          </p>
+
+          <h4>3. Orçamento Público e Leis Administrativas Centrais (Questões e Índices Opção)</h4>
+          <ul>
+            <li><strong>Ciclo Orçamentário (CF/88 art. 165):</strong> <strong>PPA</strong> (Plano Plurianual — 4 anos, estabelece diretrizes, objetivos e metas regionalizadas para despesas de capital e programas continuados); <strong>LDO</strong> (Lei de Diretrizes Orçamentárias — anual, define metas e prioridades, orienta a elaboração da LOA e dispõe sobre alterações tributárias); <strong>LOA</strong> (Lei Orçamentária Anual — estima receitas e fixa despesas nos orçamentos fiscal, da seguridade social e de investimento das estatais). Não confunda com os relatórios da <strong>LRF (LC 101/2000)</strong>: o <em>RREO</em> (bimestral) e o <em>RGF</em> (quadrimestral), que também aparecem nas alternativas da Questão 1 de Orçamento da Apostila Opção!</li>
+            <li><strong>Legislação de Apoio ao Assistente Administrativo:</strong> <strong>Lei nº 14.133/2021</strong> (Licitações e Contratos — modalidades concorrência, pregão, concurso, leilão, diálogo competitivo; dispensa e inexigibilidade; Sistema de Registro de Preços; gestão e fiscalização contratual com apoio da IN 5/2017); <strong>Lei nº 9.784/1999</strong> (Processo Administrativo Federal); <strong>Lei nº 12.527/2011</strong> (LAI — transparência ativa e passiva); <strong>Lei nº 13.709/2018</strong> (LGPD — proteção de dados pessoais e dados sensíveis de saúde); e <strong>CLT</strong> (Decreto-Lei nº 5.452/1943).</li>
+          </ul>
+
+          <h4>4. Garantias Constitucionais (`EBSERH-AP`) e Regime Comparado (`Lei 8.112/90`)</h4>
+          <p>
+            Os excertos da fonte <em>EBSERH-AP</em> reproduzem incisos literais essenciais da Constituição Federal:
+          </p>
+          <ul>
+            <li><strong>CF/88 Art. 5º, incisos LII a LVII:</strong> não extradição de estrangeiro por crime político ou de opinião; princípio do juiz natural (autoridade competente); devido processo legal; <strong>contraditório e ampla defesa</strong> em processo judicial ou administrativo; inadmissibilidade de provas ilícitas; presunção de inocência até o trânsito em julgado penal condenatório.</li>
+            <li><strong>CF/88 Art. 37, incisos II a IV:</strong> investidura mediante concurso público de provas ou de provas e títulos (ressalvados cargos em comissão); validade de <strong>até 2 anos, prorrogável uma vez por igual período</strong>; prioridade de convocação ao aprovado dentro do prazo sobre novos concursados.</li>
+            <li><strong>Referência Comparativa — Lei nº 8.112/90 (Regime Estatutário Federal):</strong> embora o empregado público da EBSERH seja <strong>celetista (CLT)</strong>, o caderno inclui excertos sobre: (a) <em>indenização de férias na exoneração</em> (Art. 78 §§ 3º–5º: 1/12 por mês de efetivo exercício ou fração superior a 14 dias, com adicional de 1/3 no primeiro período em parcelamento); (b) <em>PAD</em> (Arts. 147–149: afastamento preventivo prorrogável por igual prazo, cessando efeitos após o término; apuração por comissão de <strong>3 servidores estáveis</strong>, cujo presidente deve ter cargo efetivo superior/mesmo nível ou escolaridade igual/superior ao indiciado); e (c) <em>Licença para Tratamento de Saúde</em> (Arts. 202–203: perícia médica oficial sem prejuízo da remuneração, aceitando-se atestado particular apenas se inexistir médico oficial na localidade).</li>
+          </ul>
+        </div>
+        <div class="checklist-grid" aria-label="Metas do Módulo 05">
+<label class="check-item"><input type="checkbox" id="chk-m5-1"><span>Diferenciei Administração Direta, Indireta e Entidades Paraestatais</span></label>
+          <label class="check-item"><input type="checkbox" id="chk-m5-2"><span>Dominei Abordagem Neoclássica (PODC), PDCA, Arquivologia e PPA/LDO/LOA</span></label>
+          <label class="check-item"><input type="checkbox" id="chk-m5-3"><span>Revisei CF arts. 5º e 37 e distingui regime CLT (EBSERH) de Lei 8.112/90</span></label>
+        </div>
+      </article>
+      <!-- AULAS-GERADAS:FIM -->
+    </section>
+
+    <!-- FLASHCARDS -->
+    <section class="section-block" id="flashcards" aria-labelledby="titulo-flashcards">
+      <div class="section-header">
+        <p class="kicker">Memorização ativa</p>
+        <h2 class="section-title" id="titulo-flashcards">Flashcards Interativos com Resposta Comentada</h2>
+        <p class="section-subtitle">
+          Toque no cartão (ou pressione Enter) para revelar a resposta fundamentada nas apostilas.
+          Filtre por disciplina e marque os conceitos já dominados.
+        </p>
+      </div>
+      <div class="controls-card">
+        <div class="field">
+          <label for="filtro-flash-modulo">Filtrar baralho por módulo</label>
+          <select id="filtro-flash-modulo"></select>
+        </div>
+        <label class="check-item check-item--inline">
+          <input type="checkbox" id="chk-flash-pendentes">
+          <span>Revisar só não dominados</span>
+        </label>
+        <div class="btn-row">
+          <button type="button" class="btn btn--secondary" id="btn-embaralhar">Embaralhar</button>
+          <span class="chip" data-status="info" id="flashcard-contador">Cartão 1 de 20</span>
+        </div>
+      </div>
+
+      <div class="flashcard-stage">
+        <div class="flashcard" id="flashcard-card" role="button" tabindex="0" aria-pressed="false" aria-label="Flashcard. Ative para virar e ver a resposta.">
+          <div class="flashcard-inner" id="flashcard-inner">
+            <div class="flashcard-meta">
+              <span class="chip" data-status="info" id="flashcard-modulo-tag">Módulo</span>
+              <span class="kpi-label" id="flashcard-lado-label">Frente • Toque para virar</span>
+            </div>
+            <p class="flashcard-texto" id="flashcard-texto">Carregando cartão…</p>
+            <div class="flashcard-meta">
+              <span class="kpi-caption" id="flashcard-fonte">Fonte</span>
+              <span class="chip" id="flashcard-status-chip">Em revisão</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="btn-row btn-row--spread">
+        <div class="btn-row">
+          <button type="button" class="btn btn--secondary" id="btn-flash-anterior">Anterior</button>
+          <button type="button" class="btn btn--secondary" id="btn-flash-proximo">Próximo</button>
+          <button type="button" class="btn" id="btn-virar-flash">Virar Cartão</button>
+        </div>
+        <button type="button" class="btn btn--done" id="btn-marcar-flash" aria-pressed="false">Marcar como Dominado</button>
+      </div>
+    </section>
+
+    <!-- TRIAGEM DAS APOSTILAS -->
+    <section class="section-block" id="triagem" aria-labelledby="titulo-triagem">
+      <div class="section-header">
+        <p class="kicker">Triagem dos PDFs fornecidos • 558 páginas analisadas</p>
+        <h2 class="section-title" id="titulo-triagem">Triagem das Apostilas: o que foi usado, questão a questão</h2>
+        <p class="section-subtitle">
+          Os três PDFs foram lidos e mapeados por matéria. Deles saíram <strong>32 questões novas</strong>
+          (origem “Triagem das apostilas”) e <strong>4 flashcards</strong>, escolhidos pelos padrões de
+          cobrança e pelas lacunas do guia original — sempre com explicação fundamentada abaixo de cada item.
+        </p>
+      </div>
+      <div class="fact-grid fact-grid--3">
+        <div class="fact-card">
+          <span class="fact-number">485</span>
+          <span class="fact-label">páginas da Apostila Assistente Administrativo 2019 (Nova Concursos, Edital nº 04/2019): teoria + “Exercícios Comentados” em todas as matérias</span>
+        </div>
+        <div class="fact-card">
+          <span class="fact-number">32</span>
+          <span class="fact-label">questões novas de triagem no simulado (6 Português • 7 RLM/Informática • 5 Legislação EBSERH • 6 SUS • 8 Adm. Pública)</span>
+        </div>
+        <div class="fact-card">
+          <span class="fact-number">40</span>
+          <span class="fact-label">dicas mapeadas no guia Memoriza.aí (Dicas 1–20 de SUS/Lei 12.550; 21–40 de Português, RLM e Informática) — a espinha dorsal das aulas</span>
+        </div>
+      </div>
+      <div class="card-grid--wide">
+        <article class="info-card">
+          <span class="chip" data-status="warn">Apostila 2019 • 485 páginas</span>
+          <h3>Padrões aproveitados da apostila de 2019</h3>
+          <p>
+            Na extração de texto, foram localizadas 50 páginas de “Exercícios Comentados”, cerca de 259
+            comentários de resposta e 88 itens do tipo Certo/Errado. Os padrões mais fortes viraram questões
+            novas de fixação: interpretação/tipologia e gramática normativa (Português), redes e VPN/HTTP e
+            Windows (Informática) e a bateria de Conhecimentos Específicos (processos, qualidade, ética).
+          </p>
+        </article>
+        <article class="info-card">
+          <span class="chip" data-status="warn">Memorex Rodada 03 • 22 páginas</span>
+          <h3>Resumo “decoreba” usado como checklist de revisão</h3>
+          <p>
+            Sem bateria de questões (só 2 exemplos comentados), o valor do Memorex está no recorte de
+            revisão por matéria. Dele vieram dois reforços: as competências do SUS no <strong>art. 200 da CF</strong>
+            (flashcard novo) e a <strong>improbidade com dolo</strong> da Lei nº 8.429/1992 após a Lei nº 14.230/2021
+            (questão nova de Adm. Pública).
+          </p>
+        </article>
+        <article class="info-card">
+          <span class="chip" data-status="warn">Dicas EBSERH • 51 páginas</span>
+          <h3>40 dicas que confirmam os temas de alta incidência</h3>
+          <p>
+            O guia do Memoriza.aí não traz questões, mas suas 40 dicas (SUS e Lei nº 12.550/2011; encontros
+            vocálicos, vozes verbais, conectivos, porcentagem e Windows) são exatamente a base das Aulas 02–04.
+            A triagem apenas confirmou esses temas como prioritários — por isso ganharam questões aplicadas novas.
+          </p>
+        </article>
+      </div>
+      <div class="callout callout--warn">
+        <p class="callout-title">Nota de direitos autorais da triagem</p>
+        <p>
+          Os PDFs trazem avisos de direitos autorais (“proibida a reprodução/cópia”). Como este site será
+          publicado publicamente (GitHub/Vercel), a triagem <strong>não reproduz enunciados nem alternativas
+          das apostilas</strong>: as 32 questões foram <strong>elaboradas para o estudo</strong> a partir dos
+          temas e padrões identificados, com gabarito fundamentado na Constituição, nas leis e nas regras
+          de cada disciplina. Para treinar com as questões literais das apostilas, use os PDFs originais.
+        </p>
+      </div>
+      <div class="btn-row">
+        <button type="button" class="btn" id="btn-ver-triagem">Ver as questões da triagem no simulado</button>
+        <a class="btn btn--secondary" href="#flashcards">Revisar flashcards novos</a>
+      </div>
+    </section>
+
+    <!-- SIMULADO -->
+    <section class="section-block" id="simulado" aria-labelledby="titulo-simulado">
+      <div class="section-header">
+        <p class="kicker">Módulo 06 • Prática com correção imediata</p>
+        <h2 class="section-title" id="titulo-simulado">Quizzes e Simulado Integrado (Todas as Questões das Apostilas)</h2>
+        <p class="section-subtitle">
+          Inclui 100% das questões presentes nos excertos das apostilas (com indicação explícita quando algum
+          enunciado/alternativa estava truncado no recorte original) mais bateria de fixação elaborada
+          integralmente sobre os conteúdos do caderno — e as questões de Atualização 2026 (HU Brasil).
+          Toque em uma alternativa para receber correção imediata, gabarito comentado e pontuação ao vivo.
+        </p>
+      </div>
+
+      <div class="controls-card">
+        <div class="timer-card">
+          <div>
+            <span class="kpi-label">Simulador de tempo (FGV)</span>
+            <span class="timer-display" id="timer-display" aria-live="off">00:00</span>
+          </div>
+          <div class="btn-row">
+            <button type="button" class="btn btn--secondary" id="btn-timer-toggle">Iniciar Tempo</button>
+            <button type="button" class="btn btn--ghost" id="btn-timer-zerar">Zerar</button>
+          </div>
+        </div>
+        <div class="quiz-filters">
+          <div class="field">
+            <label for="filtro-quiz-origem">Filtrar por origem das questões</label>
+            <select id="filtro-quiz-origem"></select>
+          </div>
+          <div class="field">
+            <label for="filtro-quiz-modulo">Filtrar por disciplina</label>
+            <select id="filtro-quiz-modulo"></select>
+          </div>
+        </div>
+        <div class="placar">
+          <p class="placar-titulo" id="placar-titulo">Placar do Simulado: 0 acertos em 0 questões respondidas</p>
+          <p class="kpi-caption" id="placar-sub">Selecione qualquer alternativa abaixo para validar seu gabarito na hora.</p>
+          <button type="button" class="btn btn--ghost" id="btn-limpar-quiz">Limpar Respostas</button>
+        </div>
+        <div class="quiz-pagination">
+          <button type="button" class="btn btn--secondary btn--small" id="btn-quiz-anterior">← Questões anteriores</button>
+          <span class="kpi-caption" id="quiz-pag-info" aria-live="polite">Carregando questões…</span>
+          <button type="button" class="btn btn--secondary btn--small" id="btn-quiz-proximo">Próximas questões →</button>
+        </div>
+      </div>
+
+      <figure class="lesson-figure lesson-figure--inline">
+        <img src="assets/img/simulado.svg" alt="Prancheta com itens verificados e alvo ao fundo, representando o simulado com correção imediata." width="800" height="520" loading="lazy">
+        <figcaption>Treine com tempo cronometrado, como na prova da FGV.</figcaption>
+      </figure>
+
+      <div id="quiz-lista"></div>
+    </section>
+
+    <!-- REDAÇÃO -->
+    <section class="section-block" id="redacao" aria-labelledby="titulo-redacao">
+      <div class="section-header">
+        <p class="kicker">Prática de Produção Textual • Padrão FGV</p>
+        <h2 class="section-title" id="titulo-redacao">Texto Dissertativo-Argumentativo e Orientação para Correção por IA</h2>
+        <p class="section-subtitle">
+          Aplique o capítulo de Argumentação da Apostila Opção combinado ao repertório de SUS e Governança da EBSERH.
+        </p>
+      </div>
+
+      <div class="callout callout--warn">
+        <p class="callout-title">Limitação Técnica do Ambiente Estático (Transparência)</p>
+        <p>
+          Este Guia de Estudos funciona inteiramente em HTML/JavaScript estático dentro de um ambiente isolado
+          (sem acesso de rede a servidores ou APIs externas de Inteligência Artificial). Por isso,
+          <strong>não é possível realizar a correção semântica automática por IA diretamente nesta página</strong>.
+          Para superar essa limitação, disponibilizamos abaixo um editor com salvamento automático, métricas em
+          tempo real, checklist estrutural e um <strong>gerador de prompt calibrado</strong> para você copiar sua
+          redação com a grade de correção e colar em qualquer assistente de IA externo.
+        </p>
+      </div>
+
+      <div class="essay-card">
+        <h3>Proposta de Redação — Tema Integrado EBSERH</h3>
+        <p class="essay-theme">Os desafios da gestão hospitalar pública no Brasil: como conciliar eficiência administrativa, ensino em saúde e atendimento humanizado e integral na Rede EBSERH</p>
+        <p><strong>Textos motivadores das fontes:</strong></p>
+        <ol>
+          <li><strong>Apostila Opção — Argumentação:</strong> a dissertação argumentativa exige tese clara sustentada por raciocínio lógico e coeso;</li>
+          <li><strong>Lei nº 12.550/2011 (Art. 3º):</strong> a EBSERH articula assistência gratuita no âmbito do SUS com apoio ao ensino, à pesquisa e à formação de pessoas em saúde pública nas IFES;</li>
+          <li><strong>SUS (Integralidade e Participação Social):</strong> a gestão hospitalar deve garantir integralidade do cuidado, segurança do paciente (RDC 36/2013), humanização (HumanizaSUS) e controle social.</li>
+        </ol>
+
+        <figure class="lesson-figure lesson-figure--inline">
+          <img src="assets/img/redacao.svg" alt="Página com linhas de texto, caneta e marca de aprovação, representando a redação dissertativa." width="800" height="520" loading="lazy">
+        </figure>
+
+        <label class="field-label" for="redacao-editor">Seu texto dissertativo-argumentativo (recomendado: 20 a 30 linhas, aprox. 220 a 360 palavras)</label>
+        <textarea id="redacao-editor" rows="14" placeholder="Escreva sua redação aqui… O texto é salvo automaticamente neste aparelho."></textarea>
+        <div class="essay-stats" aria-live="polite">
+          <span id="stat-palavras">0 palavras</span>
+          <span id="stat-caracteres">0 caracteres</span>
+          <span id="stat-paragrafos">0 parágrafos</span>
+          <span id="stat-linhas">~0 linhas</span>
+        </div>
+
+        <h3>Checklist Estrutural de Autoavaliação</h3>
+        <div class="checklist-grid">
+          <label class="check-item"><input type="checkbox" id="chk-red-1"><span><strong>Introdução:</strong> contextualizei o SUS/EBSERH e apresentei tese clara?</span></label>
+          <label class="check-item"><input type="checkbox" id="chk-red-2"><span><strong>Desenvolvimento 1:</strong> fundamentei eficiência/gestão (Lei 12.550, PODC, sistemas de indicadores)?</span></label>
+          <label class="check-item"><input type="checkbox" id="chk-red-3"><span><strong>Desenvolvimento 2:</strong> abordei ensino em saúde e humanização/integralidade?</span></label>
+          <label class="check-item"><input type="checkbox" id="chk-red-4"><span><strong>Coesão e Norma Culta:</strong> revisei crase, concordância, pontuação e Novo Acordo Ortográfico?</span></label>
+          <label class="check-item"><input type="checkbox" id="chk-red-5"><span><strong>Conclusão:</strong> fechei retomando a tese com síntese propositiva viável?</span></label>
+        </div>
+
+        <h3>Prompt pronto para colar em ferramenta de IA externa (com critérios de correção)</h3>
+        <pre class="prompt-box" id="prompt-ia-preview" tabindex="0" aria-label="Prévia do prompt para correção por IA externa"></pre>
+        <div class="btn-row">
+          <button type="button" class="btn" id="btn-copiar-redacao">Copiar Prompt + Minha Redação</button>
+          <button type="button" class="btn btn--secondary" id="btn-baixar-redacao">Baixar Redação e Prompt (.txt)</button>
+        </div>
+        <p class="feedback" id="redacao-feedback" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- FONTES -->
+    <section class="section-block band-wash" id="fontes" aria-labelledby="titulo-fontes">
+      <div class="section-header">
+        <p class="kicker">Transparência de conteúdo</p>
+        <h2 class="section-title" id="titulo-fontes">Fontes Utilizadas e Nota Editorial</h2>
+      </div>
+      <p><strong>Fontes utilizadas do caderno de estudos:</strong> Gran Cursos Online (notícia do certame Ebserh 2024/2025), Apostila Opção (Assistente Administrativo — Edital nº 04/2024), Apostilas Editora Solução (500 Questões Gabaritadas — Área Assistencial e Área Administrativa, 2023), Apostila EBSERH-AP, Estatuto Social da EBSERH (GOV.BR, 2024), Lei nº 8.112/90 Atualizada e Esquematizada, Questões Gabaritadas — Apostila Opção, Guia Dicas EBSERH (Memoriza.aí) e Memorex EBSERH Assistente Administrativo Rodada 03 (Pensar Concursos).</p>
+      <p>
+        <strong>Nota editorial:</strong> todos os conteúdos e questões literais preservam fielmente o texto dos
+        excertos disponíveis; lacunas de recorte e desatualizações entre edições anteriores (IBFC/2017) e o
+        Edital nº 04/2024 (FGV) estão sinalizadas na seção de auditoria.
+      </p>
+      <h3>Fontes oficiais consultadas para a Atualização 2026</h3>
+      <ul class="source-list">
+        <li><a href="https://agenciagov.ebc.com.br/noticias/202603/ebserh-agora-e-hubrasil" target="_blank" rel="noopener">Agência Gov (25/03/2026) — Ebserh lança a marca HU Brasil; razão social permanece Ebserh; números da rede.</a></li>
+        <li><a href="https://www.gov.br/hubrasil/pt-br/acesso-a-informacao/institucional/sobre" target="_blank" rel="noopener">Portal HU Brasil — Sobre a empresa (Lei nº 12.550/2011, vínculo ao MEC, 45 hospitais).</a></li>
+        <li><a href="https://www.gov.br/hubrasil/pt-br/acesso-a-informacao/agentes-publicos/concursos-e-selecoes" target="_blank" rel="noopener">Portal HU Brasil — Concursos públicos e seleções (editais vigentes).</a></li>
+        <li><a href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12550.htm" target="_blank" rel="noopener">Lei nº 12.550/2011 — criação da Ebserh (Planalto).</a></li>
+        <li><a href="https://www.gov.br/saude/pt-br/acesso-a-informacao/institucional/competencias/legislacao/lei-no-8-080-de-19-de-setembro-de-1990" target="_blank" rel="noopener">Lei nº 8.080/1990 — Lei Orgânica da Saúde (Ministério da Saúde).</a></li>
+      </ul>
+      <p class="kpi-caption">Este é um material independente de estudos, sem vínculo oficial com a EBSERH/HU Brasil, o MEC ou a banca FGV. Confira sempre o edital vigente.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><strong>HU Estuda</strong> — Guia de Estudos EBSERH / HU Brasil • Aulas, flashcards, simulado e redação com progresso salvo no aparelho.</p>
+    <p>Razão social: Empresa Brasileira de Serviços Hospitalares (Ebserh) • Marca HU Brasil desde março de 2026.</p>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="Navegação rápida — abas do guia">
+    <a class="nav-view-link" href="#inicio" data-view="inicio">Início</a>
+    <a class="nav-view-link" href="#painel" data-view="painel">Painel</a>
+    <a class="nav-view-link" href="#aulas" data-view="aulas">Aulas</a>
+    <a class="nav-view-link" href="#flashcards" data-view="flashcards">Cards</a>
+    <a class="nav-view-link" href="#simulado" data-view="simulado">Simulado</a>
+    <a class="nav-view-link" href="#redacao" data-view="redacao">Redação</a>
+  </nav>
+
+  <div class="install-banner" id="install-banner" hidden>
+    <p><strong>Instale o HU Estuda</strong><br><span class="kpi-caption">Estude offline, sem ocupar espaço como um app pesado.</span></p>
+    <div class="btn-row">
+      <button type="button" class="btn" id="btn-instalar-banner">Instalar</button>
+      <button type="button" class="btn btn--ghost" id="btn-instalar-fechar" aria-label="Fechar convite de instalação">Agora não</button>
+    </div>
+  </div>
+
+  <dialog class="ios-dialog" id="dialog-ios" aria-labelledby="titulo-ios">
+    <h3 id="titulo-ios">Instalar no iPhone/iPad</h3>
+    <ol>
+      <li>Toque em <strong>Compartilhar</strong> <span aria-hidden="true">⬆</span> na barra do Safari.</li>
+      <li>Escolha <strong>“Adicionar à Tela de Início”</strong>.</li>
+      <li>Confirme em <strong>Adicionar</strong>. O HU Estuda abre como app, com seus estudos offline.</li>
+    </ol>
+    <button type="button" class="btn" id="btn-ios-fechar">Entendi</button>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" hidden>
+    <span id="toast-msg"></span>
+    <button type="button" class="btn btn--small" id="toast-acao" hidden>Atualizar</button>
+    <button type="button" class="btn btn--ghost btn--small" id="toast-fechar" aria-label="Fechar aviso">✕</button>
+  </div>
+
+  <noscript>
+    <p class="noscript-msg">Ative o JavaScript para usar flashcards, simulado e o painel de progresso. O conteúdo das aulas continua legível abaixo.</p>
+  </noscript>
+
+  <script src="js/dados-originais.js"></script>
+  <script src="js/dados-extras.js"></script>
+  <script src="js/dados-triagem.js"></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

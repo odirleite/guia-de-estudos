@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t">
+  <title id="t">Prédio institucional de colunas com escudo de verificação</title>
+  <rect width="800" height="520" fill="#EAF4EF"/>
+  <circle cx="105" cy="105" r="36" fill="#CFE8DC"/>
+  <circle cx="705" cy="120" r="26" fill="#FBE3D3"/>
+  <!-- prédio -->
+  <polygon points="180,205 400,95 620,205" fill="#0A4F44"/>
+  <rect x="165" y="200" width="470" height="22" rx="6" fill="#0E6B5C"/>
+  <g fill="#FFFFFF" stroke="#0E6B5C" stroke-width="5">
+    <rect x="195" y="240" width="34" height="150" rx="8"/>
+    <rect x="285" y="240" width="34" height="150" rx="8"/>
+    <rect x="375" y="240" width="34" height="150" rx="8"/>
+    <rect x="465" y="240" width="34" height="150" rx="8"/>
+    <rect x="555" y="240" width="34" height="150" rx="8"/>
+  </g>
+  <rect x="165" y="395" width="470" height="24" rx="6" fill="#0E6B5C"/>
+  <rect x="150" y="428" width="500" height="14" rx="7" fill="#F2B25C"/>
+  <!-- escudo -->
+  <g>
+    <path d="M585 300c28 16 58 22 85 20v62c0 52-36 84-85 102-49-18-85-50-85-102v-62c27 2 57-4 85-20z" fill="#E4572E"/>
+    <path d="M585 318c20 11 42 16 64 15v49c0 40-27 66-64 81-37-15-64-41-64-81v-49c22 1 44-4 64-15z" fill="#FFFFFF"/>
+    <path d="M552 388l24 24 46-52" stroke="#0E6B5C" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="205" y="160" font-family="Georgia, serif" font-size="54" font-weight="bold" fill="#0A4F44">§</text>
+</svg>

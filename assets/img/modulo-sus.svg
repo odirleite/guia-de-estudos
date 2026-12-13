@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t">
+  <title id="t">Rede de nós conectados com coração ao centro, símbolo do SUS</title>
+  <rect width="800" height="520" fill="#EAF6F1"/>
+  <g stroke="#0E6B5C" stroke-width="6" opacity="0.55">
+    <path d="M400 250L180 140M400 250L620 140M400 250L165 360M400 250L635 360M400 250L400 95M400 250L400 420M180 140L165 360M620 140L635 360"/>
+  </g>
+  <g>
+    <circle cx="180" cy="140" r="34" fill="#0E6B5C"/><circle cx="620" cy="140" r="34" fill="#F2B25C"/>
+    <circle cx="165" cy="360" r="34" fill="#2E9E77"/><circle cx="635" cy="360" r="34" fill="#E4572E"/>
+    <circle cx="400" cy="95" r="28" fill="#0A4F44"/><circle cx="400" cy="420" r="28" fill="#0A4F44"/>
+    <path d="M180 128v24M168 140h24" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+    <path d="M620 128v24M608 140h24" stroke="#17211D" stroke-width="8" stroke-linecap="round"/>
+    <path d="M165 348v24M153 360h24" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+    <path d="M635 348v24M623 360h24" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <!-- coração central -->
+  <path d="M400 355c-58-42-92-72-92-112 0-32 24-52 50-52 18 0 34 10 42 24 8-14 24-24 42-24 26 0 50 20 50 52 0 40-34 70-92 112z" fill="#E4572E"/>
+  <path d="M392 228h16v14h14v16h-14v14h-16v-14h-14v-16h14z" fill="#FFFFFF"/>
+</svg>
